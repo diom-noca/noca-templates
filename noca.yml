@@ -1,0 +1,50 @@
+repo: noca-templates
+title: Four Noca templates with prompts and sample files
+github: https://github.com/diom-noca/noca-templates
+pages: https://diom-noca.github.io/noca-templates/
+one_liner: Invoice, purchase order, NDA, and leave-request folders, each with a prompt, a field spec, fictional JSON, and a sample PDF.
+product: Templates
+product_url: https://noca.ai/templates/
+demo_url:
+signup_url: https://app.noca.ai/signup
+signup_utm: utm_source=github&utm_medium=referral&utm_campaign=noca-templates
+pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=noca-templates
+sample_href:
+topics:
+  - templates
+  - invoice
+  - nda
+  - no-code
+  - document-generation
+related:
+  products:
+    - name: Templates
+      url: https://noca.ai/templates/
+    - name: Document Generation
+      url: https://noca.ai/document-generation/
+    - name: E-Signature
+      url: https://noca.ai/e-signature/
+    - name: AI Form Builder
+      url: https://noca.ai/ai-form-builder/
+  solution:
+    name: Invoice automation
+    url: https://noca.ai/solutions/invoice-automation/
+  customer:
+    name: Rashi Foundation
+    url: https://noca.ai/customers/rashi-foundation/
+  comparison:
+    name: Noca vs PandaDoc
+    url: https://noca.ai/compare/noca-vs-pandadoc/
+faqs:
+  - q: What is in this repository?
+    a: Four template folders: invoice, purchase order, NDA, and leave request. Each has a prompt, a field spec, fictional JSON, and a sample PDF.
+  - q: Why not copy the noca.ai template page?
+    a: Those pages are sales pages. This repo keeps the files a developer can reuse, and it does not repeat the page text.
+  - q: Do the samples connect to an ERP or HR system?
+    a: No. The companies and the employee are fictional. Do not add a live NetSuite, SAP, or HR connection to these sample files.
+  - q: How do I build one in Noca?
+    a: Open the folder prompt.md and paste it into Noca. Publish the page only after you confirm the names are still fictional.
+  - q: Why is there one repo instead of four?
+    a: A separate repository for each template would be too thin. Add the next template as another folder here.
+  - q: Why is there no MCP URL?
+    a: A Noca MCP URL is private to one workspace. These folders contain prompts and sample files only.

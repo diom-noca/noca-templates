@@ -1,0 +1,1 @@
+Create a public NDA page. Prefill a mutual NDA between Northwind Labs and Harbor Analytics GmbH, dated 27 November 2026. Show the parties, a short confidentiality clause, a signature line, and a Download button for the PDF. No login and no CRM.

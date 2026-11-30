@@ -1,0 +1,12 @@
+{
+  "po_number": "PO-2026-0142",
+  "requester": "Maya Cohen",
+  "supplier_name": "Harbor Analytics GmbH",
+  "issue_date": "27 November 2026",
+  "currency": "EUR",
+  "approval_status": "pending",
+  "line_items": [
+    {"description": "Platform subscription, annual", "quantity": 1, "unit_price": 18000},
+    {"description": "Implementation", "quantity": 20, "unit_price": 220}
+  ]
+}

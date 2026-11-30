@@ -1,0 +1,15 @@
+{
+  "seller_name": "Northwind Labs",
+  "seller_address": "18 Dock Street, London",
+  "customer_name": "Harbor Analytics GmbH",
+  "customer_address": "Karl-Liebknecht-Strasse 12, 10178 Berlin",
+  "invoice_number": "INV-2026-0142",
+  "issue_date": "27 November 2026",
+  "due_date": "27 December 2026",
+  "currency": "EUR",
+  "tax_rate": 0.19,
+  "line_items": [
+    {"description": "Platform subscription, annual", "quantity": 1, "unit_price": 18000},
+    {"description": "Implementation", "quantity": 40, "unit_price": 220}
+  ]
+}

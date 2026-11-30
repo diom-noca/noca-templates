@@ -1,0 +1,1 @@
+Create a public leave-request page. Prefill employee Maya Cohen, leave type annual, start date 6 April 2026, end date 10 April 2026, and coverage by Sam Lee. Show a manager approval status and a Download button for the record. No login and no HR system.

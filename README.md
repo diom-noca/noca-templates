@@ -1,0 +1,85 @@
+# Four Noca templates with prompts and sample files
+
+The [templates](https://noca.ai/templates/) pages on noca.ai are sales pages. This repository holds the files those pages do not: a prompt, a field spec, fictional JSON, and a sample PDF.
+
+## What the demo does
+
+Four folders are included: invoice, purchase order, NDA, and leave request. Each sample uses fictional names. None of them connects to an ERP or an HR system.
+
+There is no single live app for this repo. Build a page from a folder prompt when you want a public view URL.
+
+## Flow
+
+```mermaid
+flowchart LR
+  prompt[Folder prompt] --> spec[Field spec]
+  spec --> json[Fictional JSON]
+  json --> pdf[Sample PDF]
+```
+
+## Quick start
+
+1. Open `templates/invoice/`, `templates/purchase-order/`, `templates/nda/`, or `templates/leave-request/`.
+2. Read `prompt.md`, `fields.md`, and `sample.json`.
+3. Open `output/sample.pdf`.
+4. Paste that folder prompt into Noca if you want a published page.
+5. Create a free Noca account if you need one: [sign up](https://app.noca.ai/signup?utm_source=github&utm_medium=referral&utm_campaign=noca-templates).
+
+## The exact prompt
+
+```text
+This repository has no single build prompt. Each folder under templates/ has its own prompt.md.
+```
+
+## Templates
+
+| Folder | Site page | Prompt |
+|---|---|---|
+| [invoice](templates/invoice/) | [Invoice template](https://noca.ai/templates/invoice-template/) | Seller Northwind Labs, customer Harbor Analytics GmbH, two lines, calculated totals |
+| [purchase-order](templates/purchase-order/) | [Purchase order form](https://noca.ai/templates/purchase-order-form/) | Requester Maya Cohen, supplier Harbor Analytics GmbH, approval status |
+| [nda](templates/nda/) | [NDA template](https://noca.ai/templates/nda-template/) | Mutual NDA, Northwind Labs and Harbor Analytics GmbH |
+| [leave-request](templates/leave-request/) | [Leave request form](https://noca.ai/templates/leave-request-form/) | Maya Cohen, annual leave, coverage by Sam Lee |
+
+## How it works
+
+Each folder is independent. The sample PDF is generated from that folder's JSON so you can see the fields without Noca. It is not a file downloaded from a Noca workspace. When you publish a page from one prompt, add that view URL to the folder README.
+
+## FAQ
+
+### What is in this repository?
+
+Four template folders: invoice, purchase order, NDA, and leave request. Each has a prompt, a field spec, fictional JSON, and a sample PDF.
+
+### Why not copy the noca.ai template page?
+
+Those pages are sales pages. This repo keeps the files a developer can reuse, and it does not repeat the page text.
+
+### Do the samples connect to an ERP or HR system?
+
+No. The companies and the employee are fictional. Do not add a live NetSuite, SAP, or HR connection to these sample files.
+
+### How do I build one in Noca?
+
+Open the folder prompt.md and paste it into Noca. Publish the page only after you confirm the names are still fictional.
+
+### Why is there one repo instead of four?
+
+A separate repository for each template would be too thin. Add the next template as another folder here.
+
+### Why is there no MCP URL?
+
+A Noca MCP URL is private to one workspace. These folders contain prompts and sample files only.
+
+## Related Noca products
+
+- [Templates](https://noca.ai/templates/)
+- [Document Generation](https://noca.ai/document-generation/)
+- [E-Signature](https://noca.ai/e-signature/)
+- [AI Form Builder](https://noca.ai/ai-form-builder/)
+- Solution: [Invoice automation](https://noca.ai/solutions/invoice-automation/)
+- Customer story: [Rashi Foundation](https://noca.ai/customers/rashi-foundation/)
+- Comparison: [Noca vs PandaDoc](https://noca.ai/compare/noca-vs-pandadoc/)
+
+## About Noca
+
+Noca is an AI business automation platform that combines apps, forms, document generation, e-signatures, workflows, AI agents and 60+ enterprise integrations (Salesforce, NetSuite, SAP, Priority, HubSpot, monday.com and more). Teams build with natural-language prompts and run their processes from ChatGPT, Claude and Grok through the Noca MCP Server.

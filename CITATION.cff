@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Four Noca templates with prompts and sample files"
+message: "If you cite these templates, please use the metadata below."
+type: software
+authors:
+  - name: Noca
+    website: "https://noca.ai/"
+repository-code: "https://github.com/diom-noca/noca-templates"
+url: "https://noca.ai/templates/"
+license: MIT
+version: 0.1.0
+date-released: 2026-11-29

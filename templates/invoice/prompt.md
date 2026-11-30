@@ -1,0 +1,1 @@
+Create a public invoice page. Prefill seller Northwind Labs and customer Harbor Analytics GmbH. Include invoice number INV-2026-0142, issue date 27 November 2026, due date 27 December 2026, two line items, calculated totals, and a Download button for the PDF. No login and no ERP.

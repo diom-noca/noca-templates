@@ -1,0 +1,1 @@
+Create a public purchase-order page. Prefill requester Maya Cohen, supplier Harbor Analytics GmbH, PO number PO-2026-0142, and two line items. Show a manager approval status and a Download button for the PDF. No login and no ERP.
