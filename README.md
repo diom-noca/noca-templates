@@ -6,7 +6,7 @@ This repository is the Noca templates collection. It matches the [templates](htt
 
 Eight folders are included: invoice, purchase order, NDA, leave request, vendor onboarding, employee onboarding, expense report, and sales quote. Each sample uses fictional names. None of them connects to an ERP, a CRM, or an HR system.
 
-The table below lists every template and its live demo link. Invoice, purchase order, NDA, leave request, vendor onboarding, employee onboarding, and expense report are published. The sales quote folder does not have a public view URL yet.
+The table below lists every template and its live demo link. All eight templates have a public page.
 
 ## Flow
 
@@ -42,7 +42,7 @@ This repository has no single build prompt. Each folder under templates/ has its
 | [vendor-onboarding](templates/vendor-onboarding/) | [Open](https://app.noca.ai/s/T7EcHEe) | [Vendor onboarding form](https://noca.ai/templates/vendor-onboarding-form/) |
 | [employee-onboarding](templates/employee-onboarding/) | [Open](https://app.noca.ai/s/RrZ8hzK) | [Employee onboarding form](https://noca.ai/templates/employee-onboarding-form/) |
 | [expense-report](templates/expense-report/) | [Open](https://app.noca.ai/s/qK3qbDZ) | [Expense report form](https://noca.ai/templates/expense-report-form/) |
-| [sales-quote](templates/sales-quote/) | Not published yet | [Sales quote template](https://noca.ai/templates/sales-quote-template/) |
+| [sales-quote](templates/sales-quote/) | [Open](https://app.noca.ai/s/QuG0uzI) | [Sales quote template](https://noca.ai/templates/sales-quote-template/) |
 
 ## How it works
 
