@@ -1,8 +1,8 @@
 repo: noca-templates
-title: Four Noca templates with prompts and sample files
+title: Eight Noca templates with prompts and sample files
 github: https://github.com/diom-noca/noca-templates
 pages: https://diom-noca.github.io/noca-templates/
-one_liner: Invoice, purchase order, NDA, and leave-request folders, each with a prompt, a field spec, fictional JSON, and a sample PDF.
+one_liner: Eight template folders, each with a prompt, a field spec, fictional JSON, and a sample PDF.
 product: Templates
 product_url: https://noca.ai/templates/
 demo_url:
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-pandadoc/
 faqs:
   - q: What is in this repository?
-    a: Four template folders: invoice, purchase order, NDA, and leave request. Each has a prompt, a field spec, fictional JSON, and a sample PDF.
+    a: Eight template folders: invoice, purchase order, NDA, leave request, vendor onboarding, employee onboarding, expense report, and sales quote. Each has a prompt, a field spec, fictional JSON, and a sample PDF.
   - q: Why not copy the noca.ai template page?
     a: Each folder adds a prompt, a field spec, fictional JSON, and a sample PDF for the matching template page. It does not repeat the page text.
   - q: Do the samples connect to an ERP or HR system?
@@ -45,6 +45,6 @@ faqs:
   - q: How do I build one in Noca?
     a: Open the folder prompt.md and paste it into Noca. Publish the page only after you confirm the names are still fictional.
   - q: Why is there one repo instead of four?
-    a: A separate repository for each template would be too thin. Add the next template as another folder here.
+    a: A separate repository for each template would be too thin. These eight folders stay in this one repository.
   - q: Why is there no MCP URL?
     a: A Noca MCP URL is private to one workspace. These folders contain prompts and sample files only.

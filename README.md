@@ -1,10 +1,10 @@
-# Four Noca templates with prompts and sample files
+# Eight Noca templates with prompts and sample files
 
 This repository is the Noca templates collection. It matches the [templates](https://noca.ai/templates/) on noca.ai. Each folder has a prompt, a field spec, fictional JSON, and a sample PDF.
 
 ## What the demo does
 
-Four folders are included: invoice, purchase order, NDA, and leave request. Each sample uses fictional names. None of them connects to an ERP or an HR system.
+Eight folders are included: invoice, purchase order, NDA, leave request, vendor onboarding, employee onboarding, expense report, and sales quote. Each sample uses fictional names. None of them connects to an ERP, a CRM, or an HR system.
 
 There is no single live app for this repo. Build a page from a folder prompt when you want a public view URL.
 
@@ -19,7 +19,7 @@ flowchart LR
 
 ## Quick start
 
-1. Open `templates/invoice/`, `templates/purchase-order/`, `templates/nda/`, or `templates/leave-request/`.
+1. Open a folder under `templates/`.
 2. Read `prompt.md`, `fields.md`, and `sample.json`.
 3. Open `output/sample.pdf`.
 4. Paste that folder prompt into Noca if you want a published page.
@@ -39,6 +39,10 @@ This repository has no single build prompt. Each folder under templates/ has its
 | [purchase-order](templates/purchase-order/) | [Purchase order form](https://noca.ai/templates/purchase-order-form/) | Requester Maya Cohen, supplier Harbor Analytics GmbH, approval status |
 | [nda](templates/nda/) | [NDA template](https://noca.ai/templates/nda-template/) | Mutual NDA, Northwind Labs and Harbor Analytics GmbH |
 | [leave-request](templates/leave-request/) | [Leave request form](https://noca.ai/templates/leave-request-form/) | Maya Cohen, annual leave, coverage by Sam Lee |
+| [vendor-onboarding](templates/vendor-onboarding/) | [Vendor onboarding form](https://noca.ai/templates/vendor-onboarding-form/) | Supplier Harbor Analytics GmbH, document status, approval status |
+| [employee-onboarding](templates/employee-onboarding/) | [Employee onboarding form](https://noca.ai/templates/employee-onboarding-form/) | Maya Cohen, start date, role, laptop |
+| [expense-report](templates/expense-report/) | [Expense report form](https://noca.ai/templates/expense-report-form/) | Maya Cohen, two lines, receipt placeholder, policy check |
+| [sales-quote](templates/sales-quote/) | [Sales quote template](https://noca.ai/templates/sales-quote-template/) | Northwind Labs quote for Harbor Analytics GmbH, discount approval |
 
 ## How it works
 
@@ -48,7 +52,7 @@ Each folder is independent. The sample PDF is generated from that folder's JSON 
 
 ### What is in this repository?
 
-Four template folders: invoice, purchase order, NDA, and leave request. Each has a prompt, a field spec, fictional JSON, and a sample PDF.
+Eight template folders: invoice, purchase order, NDA, leave request, vendor onboarding, employee onboarding, expense report, and sales quote. Each has a prompt, a field spec, fictional JSON, and a sample PDF.
 
 ### Why not copy the noca.ai template page?
 
@@ -64,7 +68,7 @@ Open the folder prompt.md and paste it into Noca. Publish the page only after yo
 
 ### Why is there one repo instead of four?
 
-A separate repository for each template would be too thin. Add the next template as another folder here.
+A separate repository for each template would be too thin. These eight folders stay in this one repository.
 
 ### Why is there no MCP URL?
 

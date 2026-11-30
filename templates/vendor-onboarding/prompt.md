@@ -1,0 +1,1 @@
+Create a public vendor onboarding page. Prefill supplier Harbor Analytics GmbH, a tax ID placeholder, and a document status. Show an approval status and a Download button for the vendor record. No login and no ERP.

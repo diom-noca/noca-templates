@@ -1,0 +1,1 @@
+Create a public employee onboarding page. Prefill new hire Maya Cohen, start date 6 April 2026, role Operations Coordinator, and equipment laptop. Show a manager approval status and a Download button for the record. No login and no HR system.

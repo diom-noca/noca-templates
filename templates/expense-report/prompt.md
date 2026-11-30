@@ -1,0 +1,1 @@
+Create a public expense-report page. Prefill employee Maya Cohen, two expense lines, a receipt placeholder, and a policy check. Show a manager approval status and a Download button for the PDF. No login and no HR system.

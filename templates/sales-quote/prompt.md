@@ -1,0 +1,1 @@
+Create a public sales-quote page. Prefill seller Northwind Labs and customer Harbor Analytics GmbH. Include two line items, a discount approval status, calculated totals, and a Download button for the PDF. No login and no CRM.

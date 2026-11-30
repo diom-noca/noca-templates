@@ -1,0 +1,12 @@
+{
+  "seller_name": "Northwind Labs",
+  "customer_name": "Harbor Analytics GmbH",
+  "quote_number": "Q-2026-0142",
+  "issue_date": "27 November 2026",
+  "currency": "EUR",
+  "discount_status": "pending",
+  "line_items": [
+    {"description": "Platform subscription, annual", "quantity": 1, "unit_price": 18000},
+    {"description": "Implementation", "quantity": 20, "unit_price": 220}
+  ]
+}

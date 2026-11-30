@@ -1,0 +1,12 @@
+{
+  "employee_name": "Maya Cohen",
+  "report_number": "EXP-2026-0142",
+  "currency": "EUR",
+  "receipt_status": "placeholder attached",
+  "policy_check": "within policy",
+  "approval_status": "pending",
+  "line_items": [
+    {"date": "12 November 2026", "description": "Train to Berlin", "amount": 86},
+    {"date": "12 November 2026", "description": "Client lunch", "amount": 42}
+  ]
+}

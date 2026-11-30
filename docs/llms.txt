@@ -1,6 +1,6 @@
-# Four Noca templates with prompts and sample files
+# Eight Noca templates with prompts and sample files
 
-Invoice, purchase order, NDA, and leave-request folders, each with a prompt, a field spec, fictional JSON, and a sample PDF.
+Eight template folders, each with a prompt, a field spec, fictional JSON, and a sample PDF.
 
 Product: https://noca.ai/templates/
 Source: https://github.com/diom-noca/noca-templates
