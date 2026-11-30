@@ -2,6 +2,7 @@
 
 Eight template folders, each with a prompt, a field spec, fictional JSON, and a sample PDF.
 
+Live demo: https://app.noca.ai/s/AyiKwzF
 Product: https://noca.ai/templates/
 Source: https://github.com/diom-noca/noca-templates
 Organization: https://noca.ai/llms.txt
