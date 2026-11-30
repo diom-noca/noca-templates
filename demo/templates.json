@@ -1,0 +1,50 @@
+[
+  {
+    "folder": "invoice",
+    "title": "Invoice",
+    "site": "https://noca.ai/templates/invoice-template/",
+    "demo": "https://app.noca.ai/s/AyiKwzF"
+  },
+  {
+    "folder": "purchase-order",
+    "title": "Purchase order",
+    "site": "https://noca.ai/templates/purchase-order-form/",
+    "demo": "https://app.noca.ai/s/yMUOEjn"
+  },
+  {
+    "folder": "nda",
+    "title": "NDA",
+    "site": "https://noca.ai/templates/nda-template/",
+    "demo": ""
+  },
+  {
+    "folder": "leave-request",
+    "title": "Leave request",
+    "site": "https://noca.ai/templates/leave-request-form/",
+    "demo": ""
+  },
+  {
+    "folder": "vendor-onboarding",
+    "title": "Vendor onboarding",
+    "site": "https://noca.ai/templates/vendor-onboarding-form/",
+    "demo": ""
+  },
+  {
+    "folder": "employee-onboarding",
+    "title": "Employee onboarding",
+    "site": "https://noca.ai/templates/employee-onboarding-form/",
+    "demo": ""
+  },
+  {
+    "folder": "expense-report",
+    "title": "Expense report",
+    "site": "https://noca.ai/templates/expense-report-form/",
+    "demo": ""
+  },
+  {
+    "folder": "sales-quote",
+    "title": "Sales quote",
+    "site": "https://noca.ai/templates/sales-quote-template/",
+    "demo": ""
+  }
+]

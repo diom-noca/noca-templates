@@ -6,7 +6,7 @@ This repository is the Noca templates collection. It matches the [templates](htt
 
 Eight folders are included: invoice, purchase order, NDA, leave request, vendor onboarding, employee onboarding, expense report, and sales quote. Each sample uses fictional names. None of them connects to an ERP, a CRM, or an HR system.
 
-The invoice folder has a live page at https://app.noca.ai/s/AyiKwzF. The purchase-order folder has a live page at https://app.noca.ai/s/yMUOEjn. The other folders do not have a public view URL yet.
+The table below lists every template and its live demo link. Invoice and purchase order are published. The other folders do not have a public view URL yet.
 
 ## Flow
 
@@ -33,16 +33,16 @@ This repository has no single build prompt. Each folder under templates/ has its
 
 ## Templates
 
-| Folder | Site page | Prompt |
+| Folder | Live demo | Site page |
 |---|---|---|
-| [invoice](templates/invoice/) | [Invoice template](https://noca.ai/templates/invoice-template/) | [Open](https://app.noca.ai/s/AyiKwzF). Seller Northwind Labs, customer Harbor Analytics GmbH, two lines, calculated totals |
-| [purchase-order](templates/purchase-order/) | [Purchase order form](https://noca.ai/templates/purchase-order-form/) | [Open](https://app.noca.ai/s/yMUOEjn). Requester Maya Cohen, supplier Harbor Analytics GmbH, approval status |
-| [nda](templates/nda/) | [NDA template](https://noca.ai/templates/nda-template/) | Mutual NDA, Northwind Labs and Harbor Analytics GmbH |
-| [leave-request](templates/leave-request/) | [Leave request form](https://noca.ai/templates/leave-request-form/) | Maya Cohen, annual leave, coverage by Sam Lee |
-| [vendor-onboarding](templates/vendor-onboarding/) | [Vendor onboarding form](https://noca.ai/templates/vendor-onboarding-form/) | Supplier Harbor Analytics GmbH, document status, approval status |
-| [employee-onboarding](templates/employee-onboarding/) | [Employee onboarding form](https://noca.ai/templates/employee-onboarding-form/) | Maya Cohen, start date, role, laptop |
-| [expense-report](templates/expense-report/) | [Expense report form](https://noca.ai/templates/expense-report-form/) | Maya Cohen, two lines, receipt placeholder, policy check |
-| [sales-quote](templates/sales-quote/) | [Sales quote template](https://noca.ai/templates/sales-quote-template/) | Northwind Labs quote for Harbor Analytics GmbH, discount approval |
+| [invoice](templates/invoice/) | [Open](https://app.noca.ai/s/AyiKwzF) | [Invoice template](https://noca.ai/templates/invoice-template/) |
+| [purchase-order](templates/purchase-order/) | [Open](https://app.noca.ai/s/yMUOEjn) | [Purchase order form](https://noca.ai/templates/purchase-order-form/) |
+| [nda](templates/nda/) | Not published yet | [NDA template](https://noca.ai/templates/nda-template/) |
+| [leave-request](templates/leave-request/) | Not published yet | [Leave request form](https://noca.ai/templates/leave-request-form/) |
+| [vendor-onboarding](templates/vendor-onboarding/) | Not published yet | [Vendor onboarding form](https://noca.ai/templates/vendor-onboarding-form/) |
+| [employee-onboarding](templates/employee-onboarding/) | Not published yet | [Employee onboarding form](https://noca.ai/templates/employee-onboarding-form/) |
+| [expense-report](templates/expense-report/) | Not published yet | [Expense report form](https://noca.ai/templates/expense-report-form/) |
+| [sales-quote](templates/sales-quote/) | Not published yet | [Sales quote template](https://noca.ai/templates/sales-quote-template/) |
 
 ## How it works
 

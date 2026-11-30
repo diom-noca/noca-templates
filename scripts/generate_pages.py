@@ -130,10 +130,25 @@ def page(data: dict, *, faq_only: bool) -> str:
     ]
     json_ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, indent=2)
     signup = data["signup_url"] + "?" + data["pages_signup_utm"]
-    demo = data.get("demo_url", "")
-    demo_button = (
-        f'<a class="button" href="{html.escape(demo)}?utm_source=github_pages&utm_medium=referral&utm_campaign={html.escape(campaign)}">View live demo</a>'
-        if demo else ""
+    demo_button = ""
+    rows = []
+    catalog_path = ROOT / "demo" / "templates.json"
+    if catalog_path.exists():
+        for item in json.loads(catalog_path.read_text()):
+            demo = item.get("demo") or ""
+            demo_cell = f'<a href="{html.escape(demo)}">Open</a>' if demo else "Not published yet"
+            rows.append(
+                "<tr>"
+                f"<td>{html.escape(item['title'])}</td>"
+                f"<td>{demo_cell}</td>"
+                f"<td><a href=\"{html.escape(item['site'])}\">Template page</a></td>"
+                "</tr>"
+            )
+    templates_html = (
+        "<h2>Templates</h2><table><thead><tr><th>Template</th><th>Live demo</th><th>Site page</th></tr></thead><tbody>"
+        + "".join(rows)
+        + "</tbody></table>"
+        if rows else ""
     )
     sample = data.get("sample_href", "")
     sample_link = f'<a href="{html.escape(sample)}">View sample output</a>' if sample else ""
@@ -151,6 +166,7 @@ def page(data: dict, *, faq_only: bool) -> str:
      {sample_link}</p>
   <p>Product page: <a href="{html.escape(data['product_url'])}">{html.escape(data['product'])}</a>.
      Source: <a href="{html.escape(data['github'])}">GitHub</a>.</p>
+  {templates_html}
   <h2>FAQ</h2>
   {faq_html}
 </main>
@@ -169,7 +185,9 @@ def page(data: dict, *, faq_only: bool) -> str:
   </script>
   <style>
     body {{ font: 16px/1.5 Georgia, serif; margin: 0; color: #1b1b1b; background: #f7f5f1; }}
-    main {{ max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }}
+    main {{ max-width: 52rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }}
+    table {{ border-collapse: collapse; width: 100%; font: 14px/1.4 Helvetica, Arial, sans-serif; }}
+    td, th {{ border-bottom: 1px solid #ddd; text-align: left; padding: 0.4rem; vertical-align: top; }}
     h1 {{ font-family: Helvetica, Arial, sans-serif; line-height: 1.2; }}
     h2 {{ font-family: Helvetica, Arial, sans-serif; font-size: 1.05rem; margin-top: 1.6rem; }}
     a {{ color: #1a4f8b; }}
