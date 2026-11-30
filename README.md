@@ -6,7 +6,7 @@ This repository is the Noca templates collection. It matches the [templates](htt
 
 Eight folders are included: invoice, purchase order, NDA, leave request, vendor onboarding, employee onboarding, expense report, and sales quote. Each sample uses fictional names. None of them connects to an ERP, a CRM, or an HR system.
 
-The table below lists every template and its live demo link. Invoice, purchase order, and NDA are published. The other folders do not have a public view URL yet.
+The table below lists every template and its live demo link. Invoice, purchase order, NDA, and leave request are published. The other folders do not have a public view URL yet.
 
 ## Flow
 
@@ -38,7 +38,7 @@ This repository has no single build prompt. Each folder under templates/ has its
 | [invoice](templates/invoice/) | [Open](https://app.noca.ai/s/AyiKwzF) | [Invoice template](https://noca.ai/templates/invoice-template/) |
 | [purchase-order](templates/purchase-order/) | [Open](https://app.noca.ai/s/yMUOEjn) | [Purchase order form](https://noca.ai/templates/purchase-order-form/) |
 | [nda](templates/nda/) | [Open](https://app.noca.ai/s/i6wCS00) | [NDA template](https://noca.ai/templates/nda-template/) |
-| [leave-request](templates/leave-request/) | Not published yet | [Leave request form](https://noca.ai/templates/leave-request-form/) |
+| [leave-request](templates/leave-request/) | [Open](https://app.noca.ai/s/JlQxjRp) | [Leave request form](https://noca.ai/templates/leave-request-form/) |
 | [vendor-onboarding](templates/vendor-onboarding/) | Not published yet | [Vendor onboarding form](https://noca.ai/templates/vendor-onboarding-form/) |
 | [employee-onboarding](templates/employee-onboarding/) | Not published yet | [Employee onboarding form](https://noca.ai/templates/employee-onboarding-form/) |
 | [expense-report](templates/expense-report/) | Not published yet | [Expense report form](https://noca.ai/templates/expense-report-form/) |
