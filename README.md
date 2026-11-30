@@ -6,7 +6,7 @@ This repository is the Noca templates collection. It matches the [templates](htt
 
 Eight folders are included: invoice, purchase order, NDA, leave request, vendor onboarding, employee onboarding, expense report, and sales quote. Each sample uses fictional names. None of them connects to an ERP, a CRM, or an HR system.
 
-The invoice folder has a live page at https://app.noca.ai/s/AyiKwzF. The other folders do not have a public view URL yet.
+The invoice folder has a live page at https://app.noca.ai/s/AyiKwzF. The purchase-order folder has a live page at https://app.noca.ai/s/yMUOEjn. The other folders do not have a public view URL yet.
 
 ## Flow
 
@@ -36,7 +36,7 @@ This repository has no single build prompt. Each folder under templates/ has its
 | Folder | Site page | Prompt |
 |---|---|---|
 | [invoice](templates/invoice/) | [Invoice template](https://noca.ai/templates/invoice-template/) | [Open](https://app.noca.ai/s/AyiKwzF). Seller Northwind Labs, customer Harbor Analytics GmbH, two lines, calculated totals |
-| [purchase-order](templates/purchase-order/) | [Purchase order form](https://noca.ai/templates/purchase-order-form/) | Requester Maya Cohen, supplier Harbor Analytics GmbH, approval status |
+| [purchase-order](templates/purchase-order/) | [Purchase order form](https://noca.ai/templates/purchase-order-form/) | [Open](https://app.noca.ai/s/yMUOEjn). Requester Maya Cohen, supplier Harbor Analytics GmbH, approval status |
 | [nda](templates/nda/) | [NDA template](https://noca.ai/templates/nda-template/) | Mutual NDA, Northwind Labs and Harbor Analytics GmbH |
 | [leave-request](templates/leave-request/) | [Leave request form](https://noca.ai/templates/leave-request-form/) | Maya Cohen, annual leave, coverage by Sam Lee |
 | [vendor-onboarding](templates/vendor-onboarding/) | [Vendor onboarding form](https://noca.ai/templates/vendor-onboarding-form/) | Supplier Harbor Analytics GmbH, document status, approval status |
