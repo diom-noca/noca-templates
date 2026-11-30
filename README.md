@@ -1,6 +1,6 @@
 # Four Noca templates with prompts and sample files
 
-The [templates](https://noca.ai/templates/) pages on noca.ai are sales pages. This repository holds the files those pages do not: a prompt, a field spec, fictional JSON, and a sample PDF.
+This repository is the Noca templates collection. It matches the [templates](https://noca.ai/templates/) on noca.ai. Each folder has a prompt, a field spec, fictional JSON, and a sample PDF.
 
 ## What the demo does
 
@@ -52,7 +52,7 @@ Four template folders: invoice, purchase order, NDA, and leave request. Each has
 
 ### Why not copy the noca.ai template page?
 
-Those pages are sales pages. This repo keeps the files a developer can reuse, and it does not repeat the page text.
+Each folder adds a prompt, a field spec, fictional JSON, and a sample PDF for the matching template page. It does not repeat the page text.
 
 ### Do the samples connect to an ERP or HR system?
 

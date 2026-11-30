@@ -39,7 +39,7 @@ faqs:
   - q: What is in this repository?
     a: Four template folders: invoice, purchase order, NDA, and leave request. Each has a prompt, a field spec, fictional JSON, and a sample PDF.
   - q: Why not copy the noca.ai template page?
-    a: Those pages are sales pages. This repo keeps the files a developer can reuse, and it does not repeat the page text.
+    a: Each folder adds a prompt, a field spec, fictional JSON, and a sample PDF for the matching template page. It does not repeat the page text.
   - q: Do the samples connect to an ERP or HR system?
     a: No. The companies and the employee are fictional. Do not add a live NetSuite, SAP, or HR connection to these sample files.
   - q: How do I build one in Noca?
